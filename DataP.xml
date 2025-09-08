@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite_1">
+    <test name="My Test_1">
+        <parameter name="DataProvider1" value="Providing value for the first time"> </parameter>
+        <parameter name="data1" value="ChromeValue"> </parameter>
+        <parameter name="data2" value="Adding random value"> </parameter>
+        <classes>
+            <class name="DataDriven.DataProviderExamplePractice">
+            </class>
+        </classes>
+    </test>
+</suite>

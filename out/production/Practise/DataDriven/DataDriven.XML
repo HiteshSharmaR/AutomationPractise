@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite_1">
+    <test name="Smoke">
+        <classes>
+            <class name="DataDriven.DataProviderSmoke">
+            </class>
+        </classes>
+    </test>
+
+    <test name="Integration">
+        <classes>
+            <class name="DataDriven.DataProviderIntegration">
+            </class>
+        </classes>
+    </test>
+
+    <test name="Acceptance">
+        <classes>
+            <class name="DataDriven.DataProviderExampleAcceptance">
+            </class>
+        </classes>
+    </test>
+</suite>
